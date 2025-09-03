@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dylan — Portfolio</title>
+  <meta name="description" content="Portfolio rápido y limpio de Dylan: proyectos, skills y contacto." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:," />
+  <meta property="og:title" content="Dylan — Portfolio" />
+  <meta property="og:description" content="Proyectos, skills y contacto." />
+  <meta property="og:type" content="website" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio">Dylan<span class="dot">.</span></a>
+    <nav class="nav">
+      <button class="nav-toggle" aria-expanded="false" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-list">
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#sobre">Sobre mí</a></li>
+        <li><a class="btn btn--primary" href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero__content container">
+        <h1 class="hero__title">
+          Hola, soy <span class="accent">Dylan</span>.
+          <br />Construyo cosas web <span class="underline">rápidas</span> y <span class="underline">bonitas</span>.
+        </h1>
+        <p class="hero__subtitle">
+          Frontend, un poco de backend, y cero humo. Pixel-perfect cuando hace falta, pragmático siempre.
+        </p>
+        <div class="hero__cta">
+          <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
+          <a href="#contacto" class="btn btn--ghost">Hablemos</a>
+        </div>
+      </div>
+      <div class="hero__bg" aria-hidden="true"></div>
+    </section>
+
+    <section id="proyectos" class="section container">
+      <div class="section__head">
+        <h2>Proyectos destacados</h2>
+        <p class="muted">Un puñado de cosas que no me da pena enseñar.</p>
+      </div>
+
+      <div class="grid cards">
+        <article class="card">
+          <div class="card__tag">Next.js</div>
+          <h3 class="card__title">E-commerce minimal</h3>
+          <p class="card__desc">SSR, rutas app, Stripe y panel admin ligero.</p>
+          <div class="card__actions">
+            <a class="btn btn--tiny" href="#" target="_blank" rel="noreferrer">Demo</a>
+            <a class="btn btn--tiny btn--ghost" href="#" target="_blank" rel="noreferrer">Código</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__tag">React + Vite</div>
+          <h3 class="card__title">Dash de analítica</h3>
+          <p class="card__desc">Gráficas accesibles, estado global y dark mode.</p>
+          <div class="card__actions">
+            <a class="btn btn--tiny" href="#" target="_blank" rel="noreferrer">Demo</a>
+            <a class="btn btn--tiny btn--ghost" href="#" target="_blank" rel="noreferrer">Código</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__tag">Node + SQLite</div>
+          <h3 class="card__title">API sencilla</h3>
+          <p class="card__desc">CRUD limpio, pruebas y CI con GitHub Actions.</p>
+          <div class="card__actions">
+            <a class="btn btn--tiny" href="#" target="_blank" rel="noreferrer">Docs</a>
+            <a class="btn btn--tiny btn--ghost" href="#" target="_blank" rel="noreferrer">Código</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <h2>Skills</h2>
+          <p class="muted">Lo que uso sin googlear cada 5 minutos… casi.</p>
+        </div>
+        <ul class="skills">
+          <li>HTML5 / Semántica</li>
+          <li>CSS3 / Tailwind / SASS</li>
+          <li>JavaScript / TypeScript</li>
+          <li>React / Next.js</li>
+          <li>Node.js / Express</li>
+          <li>Pruebas (Vitest/Jest)</li>
+          <li>Git / CI</li>
+          <li>Accesibilidad (a11y)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="sobre" class="section container">
+      <div class="about">
+        <img class="about__avatar" src="https://api.dicebear.com/8.x/identicon/svg?seed=Dylan" alt="Avatar de Dylan" />
+        <div>
+          <h2>Sobre mí</h2>
+          <p>
+            Soy un desarrollador que prioriza performance, DX decente y UIs con sentido.
+            Me caen bien los linters y los builds cortos. Si hay que romper monolitos,
+            que sea con métricas, no con fe.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section section--tight container">
+      <div class="contact">
+        <h2>Contacto</h2>
+        <p class="muted">¿Tienes un reto? Dame contexto y deadlines razonables.</p>
+        <form class="form" action="https://formspree.io/f/your-id" method="POST">
+          <label class="form__field">
+            <span>Nombre</span>
+            <input name="name" type="text" placeholder="Tu nombre" required />
+          </label>
+          <label class="form__field">
+            <span>Email</span>
+            <input name="email" type="email" placeholder="tu@email.com" required />
+          </label>
+          <label class="form__field form__field--full">
+            <span>Mensaje</span>
+            <textarea name="message" rows="4" placeholder="Cuéntame de tu proyecto" required></textarea>
+          </label>
+          <div class="form__actions">
+            <button class="btn btn--primary" type="submit">Enviar</button>
+            <button class="btn btn--ghost" type="reset">Limpiar</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__content">
+      <span>© <span id="year"></span> Dylan. Hecho con café y commits.</span>
+      <div class="footer__links">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="Twitter">X/Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="theme-toggle" aria-label="Cambiar tema">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.64 13a1 1 0 0 0-1.05-1.32 8 8 0 0 1-8.27-8.27A1 1 0 0 0 10 2.36 10 10 0 1 0 22 14a1 1 0 0 0-.36-1z"/></svg>
+  </button>
+
+  <script>
+    // Año dinámico y toggle de tema (sin frameworks, obvio).
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.querySelector('.theme-toggle');
+    toggle.addEventListener('click', () => {
+      document.documentElement.classList.toggle('theme-dark');
+      localStorage.setItem('theme', document.documentElement.classList.contains('theme-dark') ? 'dark' : 'light');
+    });
+    // Persistencia del tema
+    if (localStorage.getItem('theme') === 'dark') {
+      document.documentElement.classList.add('theme-dark');
+    }
+    // Menú móvil
+    const navBtn = document.querySelector('.nav-toggle');
+    const navList = document.querySelector('.nav-list');
+    navBtn.addEventListener('click', () => {
+      const open = navBtn.getAttribute('aria-expanded') === 'true';
+      navBtn.setAttribute('aria-expanded', !open);
+      navList.classList.toggle('is-open');
+    });
+  </script>
+</body>
+</html>
